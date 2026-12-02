@@ -4,7 +4,7 @@
 
 Ingeniería en Sistemas Computacionales y actualmente me enfoco en fortalecer mis habilidades en desarrollo de software.
 
-Me interesa el desarrollo Backend con Java, la programación orientada a objetos y la creación de aplicaciones funcionales. Me gusta aprender mediante proyectos, resolver problemas y trabajar en equipo.
+Busco desarrollarme profesionalmente en el área de forense digital, ciberseguridad e investigación tecnológica, integrando mis conocimientos de investigación, sistemas y desarrollo de software.
 
 ---
 
